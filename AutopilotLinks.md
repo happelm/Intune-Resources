@@ -9,7 +9,7 @@ Lab instructions for the course: [happelm.github.io/Win-AutoP](https://happelm.g
 ## 🆕 What's New
 - [What's New in Windows Autopilot](https://learn.microsoft.com/en-us/autopilot/whats-new)
 - [What's New in Windows Autopilot Device Preparation](https://learn.microsoft.com/en-us/autopilot/device-preparation/whats-new)
-- [What's New in Microsoft Intune](https://learn.microsoft.com/en-us/intune/fundamentals/whats-new)
+- [What's New in Microsoft Intune](https://learn.microsoft.com/en-us/intune/whats-new/)
 
 ## 🧭 Autopilot Today
 - [Overview of Windows Autopilot](https://learn.microsoft.com/en-us/autopilot/overview)
