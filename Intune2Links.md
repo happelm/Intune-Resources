@@ -55,13 +55,13 @@ Welcome to the curated list of resources for advanced Microsoft Intune environme
 - [Getting Started with Advanced Analytics](https://petervanderwoude.nl/post/getting-started-with-advanced-endpoint-analytics/)
 - [Enable Windows Features with Remediations](https://www.tbone.se/2022/02/25/enable-windows-features-with-proactive-remediations/)
 - [Disk Cleanup with Endpoint Analytics](https://jannikreinhard.com/use-endpoint-analytics-to-clean-up-the-disk/)
-- [Remediation Scripts (GitHub)](https://github.com/JayRHa/EndpointAnalyticsRemediationScripts)
+- [Remediation Scripts (GitHub)](https://github.com/JayRHa/intune-remediation-scripts)
 - [Win32 Apps as Remediation Without Remediation Licenses](https://sastu-insights.com/posts/The-Poor-Mans-Remediation-Win32-Apps-for-Tenants-Without-Remediation-Licenses/)
 
 ## ✅ Custom Compliance
 - [Using Custom Compliance Scripts](https://jannikreinhard.com/how-to-use-custom-compliance-script-example-script/)
 - [Custom Compliance Policies in Intune](https://call4cloud.nl/custom-compliance-policy-intune/)
-- [Custom Compliance Scripts (GitHub)](https://github.com/JayRHa/CustomComplianceScripts)
+- [Custom Compliance Scripts (GitHub)](https://github.com/JayRHa/intune-custom-compliance-scripts)
 
 ## 🔌 Device Control & Peripherals
 - [Device Control with Intune](https://blog.oceanleaf.ch/device-control-with-intune/)
@@ -130,7 +130,7 @@ Welcome to the curated list of resources for advanced Microsoft Intune environme
 
 ## 💻 ChromeOS Management
 - [Manage Chromebooks with Intune](https://www.tbone.se/2023/04/28/manage-chromebooks-with-intune/)
-- [Chrome Enterprise Connector Setup](https://hmaslowski.com/all-my-posts/f/chrome-enterprise-connector-setup-for-microsoft-intune)
+- [Chrome Enterprise Connector Setup](https://hmaslowski.com/chrome-enterprise-connector-setup-for-microsoft-intune/)
 
 ## 📊 Reporting & Inventory
 - [Change Tracking in Intune](https://blog.oceanleaf.ch/intune-change-tracking/)

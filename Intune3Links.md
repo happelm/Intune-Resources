@@ -42,7 +42,7 @@ Welcome to the curated list of resources for troubleshooting Microsoft Intune en
 
 ## 💻 Script Deployment
 - [Troubleshooting PowerShell Scripts in Intune](https://www.velessoftware.com/blog/troubleshooting-intune-powershell-scripts)
-- [Code Signing for PowerShell Scripts](https://www.gradenegger.eu/en/code-signature-for-powershell-script-files/)
+- [Code Signing for PowerShell Scripts](https://www.gradenegger.eu/en/code-signing-for-powershell-script-files/)
 
 ## 🛡️ Security Baselines & Endpoint Security
 - [Security Baselines Overview](https://learn.microsoft.com/en-us/intune/device-security/security-baselines/overview)

@@ -15,7 +15,7 @@ Lab instructions for the course: [happelm.github.io/Win-AutoP](https://happelm.g
 - [Overview of Windows Autopilot](https://learn.microsoft.com/en-us/autopilot/overview)
 - [Windows Autopilot Scenarios (Tutorials)](https://learn.microsoft.com/en-us/autopilot/tutorial/autopilot-scenarios)
 - [Compare Windows Autopilot Device Preparation and Windows Autopilot](https://learn.microsoft.com/en-us/autopilot/device-preparation/compare)
-- [Microsoft Entra Joined vs. Hybrid Joined in Cloud-native Endpoints](https://learn.microsoft.com/en-us/intune/solutions/cloud-native-endpoints/azure-ad-joined-hybrid-azure-ad-joined)
+- [Microsoft Entra Joined vs. Hybrid Joined in Cloud-native Endpoints](https://learn.microsoft.com/en-us/intune/solutions/cloud-native-endpoints/entra-join-types)
 - [Windows Autopilot FAQ](https://learn.microsoft.com/en-us/autopilot/faq)
 - [Windows Autopilot Support Information](https://learn.microsoft.com/en-us/autopilot/autopilot-support)
 
@@ -38,7 +38,7 @@ Lab instructions for the course: [happelm.github.io/Win-AutoP](https://happelm.g
 ## 📋 Deployment Profiles & Enrollment Status Page
 - [Configure Windows Autopilot Profiles](https://learn.microsoft.com/en-us/autopilot/profiles)
 - [Create Device Groups for Windows Autopilot](https://learn.microsoft.com/en-us/autopilot/enrollment-autopilot)
-- [Set Up the Enrollment Status Page](https://learn.microsoft.com/en-us/intune/intune-service/enrollment/windows-enrollment-status)
+- [Set Up the Enrollment Status Page](https://learn.microsoft.com/en-us/intune/device-enrollment/windows/setup-status-page)
 - [Troubleshoot the Enrollment Status Page](https://learn.microsoft.com/en-us/troubleshoot/mem/intune/device-enrollment/understand-troubleshoot-esp)
 - [Windows Autopilot User-driven Mode](https://learn.microsoft.com/en-us/autopilot/user-driven)
 - [Accounts CSP (Device Name Macros %SERIAL% and %RAND:x%)](https://learn.microsoft.com/en-us/windows/client-management/mdm/accounts-csp)
@@ -88,6 +88,6 @@ Lab instructions for the course: [happelm.github.io/Win-AutoP](https://happelm.g
 - [Collect Diagnostics from a Windows Device](https://learn.microsoft.com/en-us/intune/device-management/actions/collect-diagnostics)
 - [Collect MDM Logs (MdmDiagnosticsTool)](https://learn.microsoft.com/en-us/windows/client-management/mdm-collect-logs)
 - [Get-AutopilotDiagnosticsCommunity (PowerShell Gallery, community)](https://www.powershellgallery.com/packages/Get-AutopilotDiagnosticsCommunity)
-- [Exposing ESP Failures with Microsoft Graph (Rubix)](https://www.getrubix.com/blog/exposing-esp-failures-with-the-microsoft-graph)
+- [Exposing ESP Failures with Microsoft Graph (Rubix)](https://getrubix.com/blog/exposing-esp-failures-with-the-microsoft-graph)
 - [Intune Debug Toolkit (MSEndpointMgr)](https://msendpointmgr.com/intune-debug-toolkit/)
 - [Get-IntuneManagementExtensionDiagnostics (Petri Paavola, GitHub)](https://github.com/petripaavola/Get-IntuneManagementExtensionDiagnostics)
