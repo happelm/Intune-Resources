@@ -1,0 +1,4 @@
+# Redirect fixer: old URLs (Python regex, one per line) whose redirect is accepted as is.
+# Matching links are neither replaced nor reported for review.
+# Example:
+# ^https://example\.com/stable-link$

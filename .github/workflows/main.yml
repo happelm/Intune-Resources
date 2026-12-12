@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # redirect fixer commits to main
   issues: write
 
 jobs:
@@ -15,6 +15,64 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
+      # 1) Find redirects (JSON keeps every hop with its status code)
+      - name: Find redirects
+        id: redirects
+        uses: lycheeverse/lychee-action@v2
+        with:
+          fail: false
+          jobSummary: false
+          checkbox: false
+          format: json
+          output: lychee/redirects.json
+          args: >-
+            --verbose --no-progress
+            --max-retries 3 --retry-wait-time 5
+            --timeout 30
+            --accept '100..=103,200..=299,429'
+            './*Links.md'
+
+      # 2) Replace permanent redirects (301/308) in the link files
+      - name: Fix permanent redirects
+        id: fixer
+        run: |
+          if [ -s lychee/redirects.json ]; then
+            python3 -I .github/scripts/fix_redirects.py lychee/redirects.json lychee/fixer ./*Links.md
+            cat lychee/fixer/summary.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "No redirect report, skipping." | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Commit fixed links
+        if: steps.fixer.outputs.applied != '' && steps.fixer.outputs.applied != '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898244+github-actions[bot]@users.noreply.github.com"
+          git add -- *Links.md
+          git diff --cached --quiet && exit 0
+          { echo "Update ${{ steps.fixer.outputs.applied }} permanently redirected links"; echo; cat lychee/fixer/commit.txt; } > lychee/fixer/message.txt
+          git commit -F lychee/fixer/message.txt
+          git push || { git pull --rebase && git push; }
+
+      - name: Create, update or close redirect review issue
+        if: steps.fixer.outputs.review != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          title="Redirect Review"
+          num=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number')
+          if [ "${{ steps.fixer.outputs.review }}" != "0" ]; then
+            if [ -n "$num" ]; then
+              gh issue edit "$num" --body-file lychee/fixer/review.md
+            else
+              gh issue create --title "$title" --body-file lychee/fixer/review.md
+            fi
+          elif [ -n "$num" ]; then
+            gh issue close "$num" --comment "No redirects left to review."
+          fi
+
+      # 3) Check links (on the fixed files) and report broken ones
       - name: Check links
         id: lychee
         uses: lycheeverse/lychee-action@v2

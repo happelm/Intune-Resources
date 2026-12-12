@@ -32,6 +32,14 @@ All links are categorized and regularly verified.
 This repository uses **GitHub Actions** to perform daily automatic link checks.  
 If a link becomes invalid, an issue is automatically created.
 
+Links that redirect **permanently** (HTTP 301/308 on every hop) are replaced with their final URL and committed automatically; the link text stays unchanged.
+Not replaced automatically:
+
+- Temporary redirects (302/303/307), intentional short links (`aka.ms`, `go.microsoft.com/fwlink`, ...), locale or query-only changes, and PowerShell Gallery version pins: skipped, listed in the job summary.
+- Redirects to another domain, to a sign-in page, or from a Learn article to a hub page or `previous-versions`: reported in the **Redirect Review** issue for a manual decision.
+
+To accept a redirect as is, add a regex for the old URL to [`.redirectignore`](.redirectignore).
+
 ---
 
 ## 🔧 Usage
